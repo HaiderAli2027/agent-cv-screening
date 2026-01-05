@@ -1,0 +1,145 @@
+{
+  "processed": {
+    "7797b26c93a8bdbbdc9378f89c47906e": {
+      "applicant_id": 1,
+      "filename": "applicant_1.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:19:55.433808",
+      "cv_hash": "7797b26c93a8bdbbdc9378f89c47906e"
+    },
+    "7c31f040c3ac25dc114cb8315938458f": {
+      "applicant_id": 2,
+      "filename": "applicant_4.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:20:13.121177",
+      "cv_hash": "7c31f040c3ac25dc114cb8315938458f"
+    },
+    "d29a26ed4b3f0ffd1bf21459f017466e": {
+      "applicant_id": 1,
+      "filename": "applicant_5.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:28:59.527432",
+      "cv_hash": "d29a26ed4b3f0ffd1bf21459f017466e"
+    },
+    "c75ff6489a2153b96ae1ce12ea8c7aad": {
+      "applicant_id": 2,
+      "filename": "applicant_6.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:29:13.755970",
+      "cv_hash": "c75ff6489a2153b96ae1ce12ea8c7aad"
+    },
+    "fc3cf8fbce38c5f6c5d0218c4d87fe19": {
+      "applicant_id": 3,
+      "filename": "applicant_7.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:29:27.057394",
+      "cv_hash": "fc3cf8fbce38c5f6c5d0218c4d87fe19"
+    },
+    "8e6451570e497a72e32f2c45d6db0df8": {
+      "applicant_id": 4,
+      "filename": "applicant_8.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:29:49.551701",
+      "cv_hash": "8e6451570e497a72e32f2c45d6db0df8"
+    },
+    "88784527dc12edfd096696f589710c82": {
+      "applicant_id": 5,
+      "filename": "applicant_9.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:30:36.605772",
+      "cv_hash": "88784527dc12edfd096696f589710c82"
+    },
+    "407e07ec5554a60f4c34ffb5025a123b": {
+      "applicant_id": 6,
+      "filename": "applicant_10.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:31:03.513639",
+      "cv_hash": "407e07ec5554a60f4c34ffb5025a123b"
+    },
+    "1ca2767ad1a98823bc63de6682ca9b7b": {
+      "applicant_id": 7,
+      "filename": "applicant_11.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:31:22.886835",
+      "cv_hash": "1ca2767ad1a98823bc63de6682ca9b7b"
+    },
+    "0f89f5a58abff0c26e8f71ca3b62ba50": {
+      "applicant_id": 8,
+      "filename": "applicant_12.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:31:33.895936",
+      "cv_hash": "0f89f5a58abff0c26e8f71ca3b62ba50"
+    },
+    "1dd59f9654ee40ebf40796c25c43856e": {
+      "applicant_id": 9,
+      "filename": "applicant_13.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:31:47.307339",
+      "cv_hash": "1dd59f9654ee40ebf40796c25c43856e"
+    },
+    "bb77db9b3d851153d521ea1202748055": {
+      "applicant_id": 10,
+      "filename": "applicant_14.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:31:59.408842",
+      "cv_hash": "bb77db9b3d851153d521ea1202748055"
+    },
+    "f04c4263edd19779d06ed0b2ab4f1d54": {
+      "applicant_id": 11,
+      "filename": "applicant_15.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:32:16.302009",
+      "cv_hash": "f04c4263edd19779d06ed0b2ab4f1d54"
+    },
+    "fca5c814a348a9cadb459161ab14eb9f": {
+      "applicant_id": 12,
+      "filename": "applicant_16.pdf",
+      "file_type": "pdf",
+      "processed_date": "2026-01-04T15:32:28.019753",
+      "cv_hash": "fca5c814a348a9cadb459161ab14eb9f"
+    },
+    "a757797c9577549b7649434824cc8241": {
+      "applicant_id": 13,
+      "filename": "applicant_18.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:44.845173",
+      "cv_hash": "a757797c9577549b7649434824cc8241"
+    },
+    "67493b9364f65cce4bbce4382f3b12cc": {
+      "applicant_id": 14,
+      "filename": "applicant_19.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:45.753751",
+      "cv_hash": "67493b9364f65cce4bbce4382f3b12cc"
+    },
+    "d2879589e9cffa825bd2754a321dda48": {
+      "applicant_id": 15,
+      "filename": "applicant_20.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:46.678731",
+      "cv_hash": "d2879589e9cffa825bd2754a321dda48"
+    },
+    "3f2311cb4159f1396a2a9e18fa9942d5": {
+      "applicant_id": 16,
+      "filename": "applicant_21.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:47.829845",
+      "cv_hash": "3f2311cb4159f1396a2a9e18fa9942d5"
+    },
+    "4907adfe68dea8224ccf6e40baf2103c": {
+      "applicant_id": 17,
+      "filename": "applicant_22.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:48.974014",
+      "cv_hash": "4907adfe68dea8224ccf6e40baf2103c"
+    },
+    "b76c019ce86f950a7ad753fbb1560349": {
+      "applicant_id": 18,
+      "filename": "applicant_23.docx",
+      "file_type": "docx",
+      "processed_date": "2026-01-04T15:32:49.752719",
+      "cv_hash": "b76c019ce86f950a7ad753fbb1560349"
+    }
+  },
+  "metadata": {}
+}

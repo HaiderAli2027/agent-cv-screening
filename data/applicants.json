@@ -1,0 +1,2000 @@
+[
+  {
+    "name": "Calvin Johnson",
+    "email": "c_johnson@yahoo.com",
+    "phone": "+1-555-713-1838",
+    "skills": [
+      "AutoCAD",
+      "Revit",
+      "Structural Engineering",
+      "Construction Planning & Scheduling",
+      "Quality Assurance & Control",
+      "Project Estimation"
+    ],
+    "experience": [
+      {
+        "title": "Structural & Bridge Engineer",
+        "company": "Peter Kiewit Sons",
+        "duration": "Oct 2017 - Present",
+        "description": "Monitored and controlled project execution plan, maintained quality matrix and logs, negotiated construction projects with top banking corporations."
+      },
+      {
+        "title": "Lead Civil Engineer & Estimator",
+        "company": "Peter Kiewit Sons",
+        "duration": "May 2014 - Oct 2017",
+        "description": "Managed a team of engineers, initiated and coordinated RFIs and NCRs, saved $460K per year and increased overall performance by 86%."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Hargrove",
+        "duration": "Sep 2012 - Mar 2014",
+        "description": "Spearheaded the approval of shop and erection drawings, managed fulfillment of $150 million worth of construction activities."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering in Civil Engineering",
+        "institution": "California Institute of Technology",
+        "year": "2012",
+        "gpa": "3.9"
+      }
+    ],
+    "summary": "FE certified Civil Engineer with 8 years of experience in heavy civil construction, seeking senior-level project management roles.",
+    "cv_filename": "applicant_1.pdf",
+    "cv_hash": "adaab9bfe33d7c0fdebee83092b8592c",
+    "processed_date": "2026-01-04T15:04:13.738515",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Aiden Kelly",
+    "email": "aiden_kelly@gmail.com",
+    "phone": "636.507.1407",
+    "skills": [
+      "AutoCAD",
+      "Civil3D",
+      "Project management",
+      "Feasibility studies",
+      "Risk assessment",
+      "Construction supervision",
+      "Technical report writing",
+      "Team management"
+    ],
+    "experience": [
+      {
+        "title": "Senior Civil Engineer",
+        "company": "Smithson Engineering",
+        "duration": "2022-Ongoing",
+        "description": "Led and managed civil engineering projects, resulting in successful project completion and client satisfaction."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Urban Solutions Ltd.",
+        "duration": "2017-2022",
+        "description": "Worked on a wide range of civil engineering projects, including infrastructure development and urban revitalization."
+      }
+    ],
+    "education": [],
+    "summary": "Experienced Civil Engineer with a proven track record of delivering successful civil engineering solutions across various sectors.",
+    "cv_filename": "applicant_2.pdf",
+    "cv_hash": "1dd59f9654ee40ebf40796c25c43856e",
+    "processed_date": "2026-01-04T15:04:27.910926",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Kate Chausson",
+    "email": "katechausson@gmail.com",
+    "phone": "435-299-4608",
+    "skills": [
+      "AutoCAD",
+      "Structural Design",
+      "STADDPro Advanced",
+      "Problem Solving",
+      "Interpersonal Skills",
+      "Detail Oriented"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "Barthold Smith Engineering",
+        "duration": "2014-07 - 2018-08",
+        "description": "Managed 8 projects with average budgets of $3 million. Completed all projects on time and at least 10% under budget. Found three design flaws in ongoing projects, preventing catastrophic failure."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Asher Wolff Group",
+        "duration": "2014-01 - 2014-06",
+        "description": "Conducted 10 forensic investigations into damaged commercial buildings. Identified 8 major hidden design defects with failed constructions."
+      },
+      {
+        "title": "Civil Engineering Experience",
+        "company": "Various services",
+        "duration": "2013-09 - 2014-01",
+        "description": "Helping 143 residents."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. Civil Engineering",
+        "institution": "University of Idaho",
+        "year": "2009-2013",
+        "gpa": null
+      }
+    ],
+    "summary": "Detail-oriented Civil Engineer and PE with a zest for solving complex problems. Seeking to use proven project management and design skills to improve quality, cost and time metrics for NEPE Engineering.",
+    "cv_filename": "applicant_3.pdf",
+    "cv_hash": "fca5c814a348a9cadb459161ab14eb9f",
+    "processed_date": "2026-01-04T15:04:39.261113",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Harper Russo",
+    "email": "hello@reallygreatsite.com",
+    "phone": "+123-456-7890",
+    "skills": [
+      "Infrastructure-as-a-Code",
+      "scripting",
+      "operating systems",
+      "continuous build/integration",
+      "monitoring",
+      "Databases",
+      "security notification"
+    ],
+    "experience": [
+      {
+        "title": "Junior software developer",
+        "company": "Ginyard International Co.",
+        "duration": "2021",
+        "description": "Developing infrastructure-related components, optimizing existing environments, and setting up ongoing development of continuous build/integration infrastructure"
+      },
+      {
+        "title": "Senior Devops engineer",
+        "company": "Larana.Inc.",
+        "duration": "2022",
+        "description": "Delivering projects from design to testing, monitoring performance, and driving major architectural changes"
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Unknown",
+        "duration": "2018-2020",
+        "description": "Developing infrastructure-related components and optimizing existing environments"
+      }
+    ],
+    "education": [
+      {
+        "degree": "MASTER'S DEGREE",
+        "institution": "University Name",
+        "year": "2022",
+        "gpa": null
+      },
+      {
+        "degree": "BACHELOR'S DEGREE",
+        "institution": "University Name",
+        "year": "2016-2018",
+        "gpa": null
+      }
+    ],
+    "summary": "I am a strong, skilful, and self-organized DevOps engineer with 5+ years of experience developing infrastructure-related components and optimizing existing environments.",
+    "cv_filename": "applicant_10.pdf",
+    "cv_hash": "7797b26c93a8bdbbdc9378f89c47906e",
+    "processed_date": "2026-01-04T15:04:50.583736",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Antonette Dach",
+    "email": null,
+    "phone": "+1(555) 5862256",
+    "skills": [
+      "Build automation",
+      "IT operations",
+      "Java",
+      "C",
+      "C++",
+      "Cloud services",
+      "AWS",
+      "Open source technologies",
+      "Team player",
+      "Written and verbal communication",
+      "Troubleshooting",
+      "Network setups",
+      "Attention to detail"
+    ],
+    "experience": [
+      {
+        "title": "LEAD DEVOPS ENGINEER",
+        "company": "DESK.COM",
+        "duration": "12/2013-present",
+        "description": "The pursuit of continuous self-improvement, and technical achievement. Making data driven decisions to improve resilience, and service quality."
+      },
+      {
+        "title": "TECH LEAD DEVOPS ENGINEER",
+        "company": null,
+        "duration": "12/2006-09/2013",
+        "description": "Maintain the R&D runtime environments by providing environment provisioning automation on private and public clouds."
+      },
+      {
+        "title": "LEAD DEVOPS ENGINEER",
+        "company": null,
+        "duration": "01/2004-09/2006",
+        "description": "Work closely with quality engineering, product management and other team members to develop, test and deploy high quality software."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's Degree",
+        "institution": "RUTGERS UNIVERSITY",
+        "year": null,
+        "gpa": null
+      }
+    ],
+    "summary": null,
+    "cv_filename": "applicant_11.pdf",
+    "cv_hash": "7c31f040c3ac25dc114cb8315938458f",
+    "processed_date": "2026-01-04T15:05:08.055951",
+    "file_type": "pdf"
+  },
+  {
+    "name": "ESSICA CLAIRE",
+    "email": null,
+    "phone": "(555) 432-1000",
+    "skills": [
+      "Microsoft Azure Cloud",
+      "Amazon Web Services (AWS)",
+      "Azure Monitor",
+      "Azure Application Insights",
+      "Log Analytics",
+      "Splunk",
+      "Prometheus",
+      "Bash",
+      "PowerShell",
+      "YAML",
+      "Python",
+      "HCL",
+      "Groovy",
+      "Salesforce",
+      "Grafana",
+      "CloudTrail",
+      "Dynatrace",
+      "Git",
+      "Atlassian Bitbucket",
+      "Azure Repos",
+      "Linux",
+      "Windows",
+      "MacOS",
+      "Jenkins",
+      "CircleCi",
+      "Bamboo",
+      "Azure DevOps",
+      "Nginx",
+      "Apache",
+      "Tomcat",
+      "WebSphere",
+      "JBoss",
+      "Nexus",
+      "JFrog",
+      "Maven",
+      "MSBuild",
+      "Gradle",
+      "ANT",
+      "Ansible",
+      "Chef",
+      "Terraform",
+      "Kubernetes",
+      "MS SQL Server",
+      "Oracle",
+      "Postgresql",
+      "TCP/IP",
+      "VPC",
+      "FTP/SFTP",
+      "SMTP",
+      "HTTP/HTTPS",
+      "NDS",
+      "DHCP",
+      "NFS",
+      "WAN"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Radius Ai",
+        "duration": "10/2020 to Current",
+        "description": "Experienced in migrating applications from on-prem to Azure Cloud, setting up databases, automating processes, and partnering as an administrator on Microsoft Azure."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor",
+        "institution": "Leeds Beckett University",
+        "year": "2016",
+        "gpa": null
+      }
+    ],
+    "summary": "DevOps Engineer and Cloud professional with 6 years of experience in various roles, passionate about Cloud computing and its future with extensive experience on Microsoft Azure Cloud.",
+    "cv_filename": "applicant_12.pdf",
+    "cv_hash": "d29a26ed4b3f0ffd1bf21459f017466e",
+    "processed_date": "2026-01-04T15:05:40.020299",
+    "file_type": "pdf"
+  },
+  {
+    "name": "James Edward",
+    "email": "info@resumekraft.com",
+    "phone": "202-555-0120",
+    "skills": [
+      "Aws",
+      "Azure",
+      "Google Cloud",
+      "Red Hat OpenShift",
+      "Linux",
+      "Centos",
+      "Tomcat",
+      "Terraform",
+      "Ansible",
+      "Github",
+      "Jenkins",
+      "Python",
+      "Bash",
+      "Powershell",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": [
+      {
+        "title": "Cloud Devops Engineer",
+        "company": "MarkBarnLLC",
+        "duration": "Feb 2019 - Present",
+        "description": "Experience in deploying and managing cloud-based solutions, preferably using platforms such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP)"
+      },
+      {
+        "title": "Solution Architect (DeVOpS)",
+        "company": "Amazon",
+        "duration": "Jul 2015 - Feb 2019",
+        "description": "Assist with migration of virtual servers to the AWS cloud environment using the VM Import/Export utilities"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science",
+        "institution": "San Jose State University",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "Highly skilled and experienced Cloud DevOps Engineer with a strong background in designing, implementing, and maintaining scalable cloud infrastructure",
+    "cv_filename": "applicant_13.pdf",
+    "cv_hash": "c75ff6489a2153b96ae1ce12ea8c7aad",
+    "processed_date": "2026-01-04T15:05:54.742230",
+    "file_type": "pdf"
+  },
+  {
+    "name": null,
+    "email": "youremail@gmail.com",
+    "phone": "895555555",
+    "skills": [
+      "S-Frame",
+      "EPANET",
+      "FlowMaster",
+      "StormCAD",
+      "Culvert Master",
+      "SewerCAD",
+      "Trigonometry"
+    ],
+    "experience": [
+      {
+        "title": "CIVIL ENGINEER",
+        "company": "STR Construction",
+        "duration": "August 2016 - Present",
+        "description": "Supervise 18 project employees, attend meetings, trained new employees, perform drafting, inspect inventories, and prepared orders for civil projects."
+      },
+      {
+        "title": "SURVEYOR TECHNICIAN",
+        "company": "Boston Builder Brothers",
+        "duration": "July 2011 - June 2016",
+        "description": "Performed column plumbing, completed Job Hazard Assessments, wrote weekly quantity reports, and maintained client relationships."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. CIVIL ENGINEER",
+        "institution": "King's College",
+        "year": "2011",
+        "gpa": null
+      },
+      {
+        "degree": "A.A. ARCHITECTURE",
+        "institution": "King's College",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "A registered member of ICE and ClOB and a Civil Engineer with 7+ years of experience, capable of working independently with minimum supervision, and committed to providing high-quality service to every project, with a focus on health, safety, and environmental issues.",
+    "cv_filename": "applicant_14.pdf",
+    "cv_hash": "fc3cf8fbce38c5f6c5d0218c4d87fe19",
+    "processed_date": "2026-01-04T15:06:07.818726",
+    "file_type": "pdf"
+  },
+  {
+    "name": "JESSICACLAIRE",
+    "email": null,
+    "phone": null,
+    "skills": [
+      "Cloud platforms",
+      "AWS",
+      "Azure",
+      "Containers",
+      "Docker",
+      "Kubernetes",
+      "Source and Version Control",
+      "Git",
+      "Github",
+      "SVN",
+      "Databases",
+      "Oracle",
+      "SQL Server",
+      "MySQL",
+      "PostgresSQL",
+      "Scripting",
+      "Groovy",
+      "UNIX Shell Scripts",
+      "Bash",
+      "Git Bash",
+      "Putty",
+      "iTerm",
+      "Framework/DevOps Tools",
+      "SonarQube",
+      "Nexus",
+      "Artifactory",
+      "Operating Systems",
+      "Ubuntu",
+      "Red Hat Linux",
+      "Windows",
+      "HP-UX",
+      "Solaris"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Radancy",
+        "duration": "05/2019 to Current",
+        "description": "Set up CI/CD pipelines for Microservices and integrated tools, created and automated platform environment setup, and collaborated with cross-functional teams."
+      },
+      {
+        "title": "AZURE CLOUD ENGINEER",
+        "company": "Applied Information Sciences, Inc.",
+        "duration": "02/2016 to 03/2019",
+        "description": "Set up CI/CD pipelines for Microservices and integrated tools, created and automated platform environment setup, and implemented master-slave architecture to improve Jenkins performance."
+      }
+    ],
+    "education": [],
+    "summary": "8+ years of professional IT experience in design, development, build, and deployment of web applications, with 3+ years of experience in practicing DevOps, Cloud Automation, and Quality Engineering.",
+    "cv_filename": "applicant_15.pdf",
+    "cv_hash": "8e6451570e497a72e32f2c45d6db0df8",
+    "processed_date": "2026-01-04T15:06:30.479110",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": null,
+    "phone": null,
+    "skills": [
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Ansible",
+      "Jenkins",
+      "Maven",
+      "Git",
+      "SQL",
+      "MySQL",
+      "Oracle",
+      "MS SQL Server",
+      "Shell Scripting",
+      "Python",
+      "Apache Tomcat",
+      "WebLogic",
+      "JBoss",
+      "CloudFormation",
+      "Puppet",
+      "Kubernetess",
+      "CCCK",
+      "IDE",
+      "CCL",
+      "FLUL",
+      "Oraue"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "CADFNT Bigbear",
+        "duration": "12/2020 - present",
+        "description": "Implemented a container-based deployment system using Kubernetes, worked with container orchestration, and managed container clusters."
+      }
+    ],
+    "education": [],
+    "summary": "Highly skilled DevOps engineer with experience in containerization, cloud computing, and automation.",
+    "cv_filename": "applicant_16.pdf",
+    "cv_hash": "88784527dc12edfd096696f589710c82",
+    "processed_date": "2026-01-04T15:07:21.790225",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": "m.resumesample@example.com",
+    "phone": "(555)432-1000",
+    "skills": [
+      "AWS",
+      "EC2",
+      "Fargate",
+      "ELB",
+      "SES",
+      "SNS",
+      "VPC",
+      "Route53",
+      "Confluence",
+      "Newrelic",
+      "Sumo",
+      "Ops Genie",
+      "Octopus",
+      "Jira",
+      "Git",
+      "Python",
+      "Prometheus",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "SQL",
+      "NoSQL",
+      "Red Hat Linux"
+    ],
+    "experience": [
+      {
+        "title": "Devops Engineer",
+        "company": "Northstar Financial Services Group LLC",
+        "duration": "07/2021-Current",
+        "description": "Monitored automated build and continuous software integration process to drive build/release logic, failure resolution. Provisioned AWS services using Terraform for IAC. Managed databases using SQL and NoSQL technologies, ensuring data integrity and security."
+      },
+      {
+        "title": "Linux Engineer",
+        "company": "Cognizant Technology Solutions",
+        "duration": "06/2019-05/2021",
+        "description": "Maintains and supports Data center operations including server hardware, systems software and all configurations modification required on Microsoft and Linux server. Perform virtual machine deployments and extensively use utilities and high availability tools."
+      },
+      {
+        "title": "Cloud Engineer",
+        "company": "Dish Network Corporation",
+        "duration": null,
+        "description": null
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science",
+        "institution": "East Tennessee State University",
+        "year": "2018",
+        "gpa": null
+      },
+      {
+        "degree": "Bachelor of Science",
+        "institution": "Madonna University",
+        "year": "2012",
+        "gpa": null
+      }
+    ],
+    "summary": "Experienced DevOps and Cloud Engineer with a focus on RedHat Linux and Aws Cloud technologies.",
+    "cv_filename": "applicant_17.pdf",
+    "cv_hash": "407e07ec5554a60f4c34ffb5025a123b",
+    "processed_date": "2026-01-04T15:07:48.251977",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Tony Almeida",
+    "email": "tony@hiration.com",
+    "phone": "+1(333)5557777",
+    "skills": [
+      "Containerization",
+      "Version Control",
+      "Database Management",
+      "Database Administration",
+      "Load Balancing",
+      "Virtualization",
+      "Cloud Technology Management",
+      "Cloud Computing",
+      "Server Maintenance",
+      "Infrastructure Monitoring",
+      "Docker",
+      "GIT",
+      "Nagios",
+      "Linux",
+      "Apache",
+      "CouchDB",
+      "Android Java",
+      "Python",
+      "HAProxy",
+      "AWS"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Rentel Software Development",
+        "duration": "Mar'15-Present",
+        "description": "Managed the infrastructure, avoided single point of failure, monitored RAU, and handled configuration and deployment of infrastructure and services."
+      },
+      {
+        "title": "Android Developer",
+        "company": "Dragon Embedded Technologies",
+        "duration": "Feb14-Feb15",
+        "description": "Created an Android App using SIP protocol and integrated call management services."
+      },
+      {
+        "title": "Android Developer",
+        "company": "Bingway Solution Pvt. Ltd.",
+        "duration": "Mar10-Jan'14",
+        "description": "Developed an Android App for Android TV service which pairs with a complementary call alerting service for Android phones."
+      }
+    ],
+    "education": [],
+    "summary": "7+ years experienced DevOps Engineer with in-depth experience in managing cloud-based technology and space, effectively handling configuration and deployment of infrastructure and services.",
+    "cv_filename": "applicant_18.pdf",
+    "cv_hash": "1ca2767ad1a98823bc63de6682ca9b7b",
+    "processed_date": "2026-01-04T15:08:05.432627",
+    "file_type": "pdf"
+  },
+  {
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "phone": "(212)204-5645",
+    "skills": [
+      "AutoCAD",
+      "MS Office (Advanced)",
+      "Project Management"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "SOCIALPROJECTSCOMPANY",
+        "duration": "September 1998-Present",
+        "description": "Lead inspections of all work, workmanship, application of materials and equipment installed for conformance with contract documents and code requirements"
+      },
+      {
+        "title": "Engineer",
+        "company": "BIGBOYSBRIGADE",
+        "duration": "September 1998-Present",
+        "description": "Monitor construction progress to document inconsistencies, code violations, improper materials or techniques in the application of materials"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Engineering",
+        "institution": "COWELLUNIVERSITY",
+        "year": "1995",
+        "gpa": "Cum Laude"
+      }
+    ],
+    "summary": "Civil Engineer with over 10 years of experience of managing electrical power projects, civil and structural designs",
+    "cv_filename": "applicant_19.pdf",
+    "cv_hash": "0f89f5a58abff0c26e8f71ca3b62ba50",
+    "processed_date": "2026-01-04T15:08:15.958767",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Neil Burrows",
+    "email": "neilburrows@yaho0.com",
+    "phone": "(203)297-6342",
+    "skills": [
+      "Analytical Thinking Skills",
+      "Expert Field Investigation Skills",
+      "Expert Principles and Practices",
+      "Expert Project Management",
+      "Expert Engineering",
+      "Creative Problem Solving"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "Hexagon Corporation",
+        "duration": "Sep 2014\u2014Sep 2019",
+        "description": "Carefully managed projects so that milestones were met during agreed time and within budget confines. Attended meetings to discuss projects with clients, contractors, and stakeholders. Created detailed plans and frequently monitored progress to assure project goals were met."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Racon & Lewis Ltd",
+        "duration": "Aug 2012\u2014Aug 2014",
+        "description": "Planned and directed the execution of various projects, keeping economical, administrative, and physical requirements in mind. Trained incoming engineers to meet standards and protocol expectations."
+      },
+      {
+        "title": "Junior Civil Engineer",
+        "company": "Racon & Lewis Ltd",
+        "duration": "Aug 2009\u2014Aug 2012",
+        "description": "Assisted senior engineers with any and all tasks related to ensuring project success. Inspected all materials to ensure project specifications and quantities were properly met."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Civil Engineering",
+        "institution": "New York University",
+        "year": "2009-2011",
+        "gpa": "3.9"
+      },
+      {
+        "degree": "Bachelor of Civil Engineering",
+        "institution": "Manhattan College",
+        "year": "2005-2009",
+        "gpa": null
+      }
+    ],
+    "summary": "Dedicated and experienced Civil Engineer with extensive knowledge of engineering principles, theories, specifications, and standards. Proven track record of finishing complex projects under budget and ahead of schedule.",
+    "cv_filename": "applicant_20.pdf",
+    "cv_hash": "bb77db9b3d851153d521ea1202748055",
+    "processed_date": "2026-01-04T15:08:27.668774",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Michael Lopez",
+    "email": "@help@enhancv.com",
+    "phone": "+1-732-141-8216",
+    "skills": [
+      "GCP",
+      "DevOps",
+      "Engineer",
+      "AWS",
+      "CloudFormation",
+      "Azure",
+      "Json",
+      "Tensorflow",
+      "TeamCity",
+      "HashiCorp",
+      "Terraform",
+      "Jenkins",
+      "CI/CD",
+      "IAM",
+      "Networking"
+    ],
+    "experience": [
+      {
+        "title": "GCP DevOps Engineer",
+        "company": "Lessard",
+        "duration": "2022-Ongoing",
+        "description": "Configuring, developing, and monitoring GCP services and other cloud services to increase delivery speed by 65%. Assured the system is 100% reliable by protecting the GCP with various vulnerabilities patches."
+      },
+      {
+        "title": "Senior DevOps Engineer",
+        "company": "Bernier",
+        "duration": "2018-2021",
+        "description": "Maintained and optimized a 40-node Elasticsearch cluster that collects 1 billion documents daily. Created the new PCI-DSS RHEL6 hardening for the company."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Rolph",
+        "duration": "2014-2018",
+        "description": "Configuring Kubernetes-Based Solutions & Clusters. Ensured 100% code coverage through unit testing and integration tests for all critical use cases."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Software Development",
+        "institution": "Hodges University",
+        "year": "2010-2014",
+        "gpa": null
+      }
+    ],
+    "summary": "GCP DevOps Engineer with 8+ years of experience in GCP, AWS, CloudFormation, Azure engineering, deploying, and maintaining cloud-based solutions to optimize performance.",
+    "cv_filename": "applicant_21.pdf",
+    "cv_hash": "f04c4263edd19779d06ed0b2ab4f1d54",
+    "processed_date": "2026-01-04T15:08:44.189604",
+    "file_type": "pdf"
+  },
+  {
+    "name": "JANIS MILLER",
+    "email": null,
+    "phone": "+1 (555) 123 5077",
+    "skills": [
+      "Demonstrate initiative, tenacity and excellent communication skills",
+      "Logical thinker with a willingness to learn",
+      "Resilient and a flexible approach to working",
+      "Results driven with strong communication skills",
+      "Previous work estimation experience",
+      "Interpret subsurface conditions and prepare investigation records",
+      "Contribute to environmental monitoring and technical reports",
+      "Storm water flow and retention calculations, pumping and piping design skills"
+    ],
+    "experience": [
+      {
+        "title": "Graduate Civil Engineer",
+        "company": "SCHUPPE, CREMIN AND FEIL",
+        "duration": "06/2018 \u2014 present",
+        "description": "Engage in a team environment, working closely with project managers and co-workers to complete work programs. Safely performing work, both in the field and office, and operating vehicles on behalf of the company. Perform engineering design calculations and prepare construction documents, including engineering drawings, specifications, and bid documents, for a variety of environmental site remediation projects. Serve as a resident engineer / site lead for construction quality assurance."
+      },
+      {
+        "title": "Graduate Civil Engineer",
+        "company": "LEANNON-LEMKE",
+        "duration": "04/2014 - 04/2018",
+        "description": "Assist with writing proposals, reports, cost estimating, specifications, and permit documents with senior technical advice and review. Handle equipment, including operation, calibration, and maintenance, in accordance with regulatory requirements. Coordinate and provide oversight of subcontractors. Document field activities and verbally communicate site conditions, observations, and activities. Travel for out-of-town project opportunities. Work outdoors in all seasonal weather conditions"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's",
+        "institution": "OTIS COLLEGE OF ART AND DESIGN",
+        "year": null,
+        "gpa": null
+      }
+    ],
+    "summary": null,
+    "cv_filename": "applicant_22.docx",
+    "cv_hash": "a757797c9577549b7649434824cc8241",
+    "processed_date": "2026-01-04T15:08:45.198710",
+    "file_type": "docx"
+  },
+  {
+    "name": "Robert Smith",
+    "email": "Email: Senior Civil Engineer Linkedln:mnkedin",
+    "phone": "(123)456 72",
+    "skills": [
+      "Construction Management",
+      "Civil Engineering",
+      "Contract Administration"
+    ],
+    "experience": [
+      {
+        "title": "Senior Civil Engineer",
+        "company": "WELL HONOR CONSTRUCTION CORPORATION",
+        "duration": "August 2013 - 2020",
+        "description": "Supervised all aspects of construction projects, managed a group of engineers and GIS specialists, selected and supervised architects, contractors and structural engineers."
+      },
+      {
+        "title": "Senior Civil Engineer",
+        "company": "Delta Corporation",
+        "duration": "2010 - 2013",
+        "description": "Program Manager for GGHTD Bridge inspection program, created and managed Americans With Disabilities Act mandated Accessibility Transition plans."
+      },
+      {
+        "title": "Senior Environmental Engineer",
+        "company": null,
+        "duration": null,
+        "description": "Responsible for the solid waste department, consisting of resource recovery facility, landfill capacity calculations, new landfill siting and recycling programs."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Business Administration",
+        "institution": "University of Michigan, Ann Arbor",
+        "year": null,
+        "gpa": null
+      }
+    ],
+    "summary": "A highly talented, professional and dedicated Civil Engineer with twelve years experience in planning, designing, supervision and directing the construction and maintenance of buildings, roads and pipelines.",
+    "cv_filename": "applicant_23.docx",
+    "cv_hash": "67493b9364f65cce4bbce4382f3b12cc",
+    "processed_date": "2026-01-04T15:08:46.217696",
+    "file_type": "docx"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": "resumesample@example.com",
+    "phone": "(555) 432-1000",
+    "skills": [
+      "C",
+      "Java",
+      "Active Directory",
+      "Linux",
+      "Development",
+      "Sys Admin",
+      "Networking"
+    ],
+    "experience": [
+      {
+        "title": "Devops Engineer",
+        "company": "Deloitte & Touche L.L.P.",
+        "duration": "04/2013 - Current",
+        "description": "Designed a development suite of open source, cross platform tools and migrated existing teams to new dev environment"
+      },
+      {
+        "title": "Systems Engineer",
+        "company": "Collins Aerospace",
+        "duration": "04/2013 - 04/2015",
+        "description": "Windows CE Driver and App Development, Improved reference Wifi driver, and Embedded Linux Development"
+      },
+      {
+        "title": "Engineering Co-op",
+        "company": "Baxter",
+        "duration": "2011 - 07/2012",
+        "description": "Improved build server compilation of multi-layer software project and implemented Obfuscation solution"
+      },
+      {
+        "title": "Technician",
+        "company": "Eurofins Scient.",
+        "duration": "04/2010 - 2011",
+        "description": "Prepared documentation and calculations for renewal of A2LA accreditation and calculated uncertainty statistics for calibration equipment"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science: Computer Engineering",
+        "institution": "The University of Akron",
+        "year": "2013",
+        "gpa": null
+      }
+    ],
+    "summary": "Systems Engineer with expertise in all aspects of the software development life cycle, including requirements analysis, design, development and production support",
+    "cv_filename": "applicant_24.docx",
+    "cv_hash": "d2879589e9cffa825bd2754a321dda48",
+    "processed_date": "2026-01-04T15:08:47.305567",
+    "file_type": "docx"
+  },
+  {
+    "name": "Payton Webster",
+    "email": "payton.webster10@yahoo.com",
+    "phone": "1-332-521-6389",
+    "skills": [
+      "AWS",
+      "Jenkins",
+      "Cit",
+      "Python",
+      "Kubernetes",
+      "CI/CD pipelines",
+      "containerization",
+      "cloud-based solutions"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Tech Solutions Inc.",
+        "duration": "2022 - Ongoing",
+        "description": "Developed and executed comprehensive DevOps strategies, resulting in an increase in system scalability and a reduction in deployment time by 50%. Implemented CI/CD pipelines using Jenkins, Git, and Docker to automate software delivery processes. Improved system monitoring and alerting capabilities, enhancing overall system reliability by 40%. Collaborated with development teams to identify and resolve performance bottlenecks, resulting in a 30% increase in system response time."
+      },
+      {
+        "title": "SRE Engineer",
+        "company": "Cloud Technologies Co.",
+        "duration": "2017 - 2022",
+        "description": "Managed and optimized cloud infrastructure, ensuring high availability and scalability for critical systems used by millions of users. Implemented Kubernetes for container orchestration, resulting in a 20% reduction in infrastructure costs. Automated manual tasks using Ansible, saving an average of 10 hours per week for the operations team. Developed disaster recovery plans and conducted regular system backups, minimizing downtime and data loss in case of failures."
+      },
+      {
+        "title": "Software Developer",
+        "company": "Innovative Solutions Ltd.",
+        "duration": "2015 - 2017",
+        "description": "Designed and developed scalable web applications using Python and Django framework, ensuring efficient and reliable performance. Implemented automated testing using pytest, resulting in a 40% reduction in production bugs. Optimized database performance by implementing efficient query algorithms, leading to a 30% decrease in response time. Implemented containerization using Docker, improving application deployment and scalability."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's degree",
+        "institution": "Unknown",
+        "year": "Unknown",
+        "gpa": null
+      }
+    ],
+    "summary": "Passionate and experienced DevOps Engineer with a Bachelor's degree in Computer Science and over 6 years of professional experience. Skilled in implementing cloud-based solutions, CI/CD pipelines, and containerization technologies. Expertise in AWS, Jenkins, Cit, Python, and Kubernetes. Proven track record of optimizing system performance, reducing deployment time, and enhancing overall reliability. Strong problem-solving and communication skills. Actively seek opportunities to expand knowledge and collaborate with cross-functional teams. Most proud of contributions to open-source projects and mentoring junior engineers.",
+    "cv_filename": "applicant_25.docx",
+    "cv_hash": "3f2311cb4159f1396a2a9e18fa9942d5",
+    "processed_date": "2026-01-04T15:08:48.436540",
+    "file_type": "docx"
+  },
+  {
+    "name": "Abdirahman Dickinson",
+    "email": "john-hempstead@example.com",
+    "phone": "854-831-1367",
+    "skills": [
+      "ansible",
+      "lit-yuk",
+      "gir",
+      "aws",
+      "devops",
+      "python",
+      "docker",
+      "puppet",
+      "apache"
+    ],
+    "experience": [
+      {
+        "title": "Sr. DevOps Engineer",
+        "company": "Dufour",
+        "duration": "2015 - Ongoing",
+        "description": "Managed a Chef environment with roles, 400 cookbooks, and 5,000 nodes. Created the new PCI-DSS RHEL 6 hardening for the company. Completed data automation project 3 months ahead of schedule and $80k under budget for our manufacturing sites in China."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Lessard",
+        "duration": "2013",
+        "description": "On-call 24/7 as a L5 engineer. Have experience working on Microsoft Office 365 System. Maintained and optimized a 40-node ElasticSearch that collects billion documents daily."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Stracke",
+        "duration": "2011 - 2013",
+        "description": "Worked with a team of developers to develop Human Manager using Spring and Angular."
+      },
+      {
+        "title": "Junior DevOps Engineer",
+        "company": "Wyman Ltd",
+        "duration": "2010-2011",
+        "description": ""
+      }
+    ],
+    "education": [
+      {
+        "degree": null,
+        "institution": "University of Richmond",
+        "year": "2006 - 2010",
+        "gpa": "3.85 / 4.0"
+      }
+    ],
+    "summary": "Human resources are like natural resources; they're often buried deep. You have to go looking for them, they're not just lying around on the surface. You have to create the circumstances where they show themselves.",
+    "cv_filename": "applicant_26.docx",
+    "cv_hash": "4907adfe68dea8224ccf6e40baf2103c",
+    "processed_date": "2026-01-04T15:08:49.478181",
+    "file_type": "docx"
+  },
+  {
+    "name": "James Edward",
+    "email": "info@resumekraft.com",
+    "phone": "202-555-0120",
+    "skills": [
+      "AWS Cloud Services",
+      "Red Hat OpenShift",
+      "Linux",
+      "Centos",
+      "Tomcat",
+      "Apache",
+      "Terraform",
+      "Ansible",
+      "Github",
+      "Jenkins"
+    ],
+    "experience": [
+      {
+        "title": "Cloud DevOps Engineer",
+        "company": "Mark Barn LLC",
+        "duration": "Feb 2019 - Present",
+        "description": "Experience in deploying and managing cloud-based solutions, preferably using platforms such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP)"
+      },
+      {
+        "title": "SOLUTION ARCHITECT (Devops)",
+        "company": "Amazon",
+        "duration": "Jul 2015 - Feb 2019",
+        "description": "Assist with migration of virtual servers to the AWS cloud environment using the VM Import/Export utilities."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelors of Science",
+        "institution": "San Jose State University",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "Highly skilled and experienced Cloud DevOps Engineer with a strong background in designing, implementing, and maintaining scalable cloud infrastructure.",
+    "cv_filename": "applicant_27.docx",
+    "cv_hash": "b76c019ce86f950a7ad753fbb1560349",
+    "processed_date": "2026-01-04T15:08:50.263888",
+    "file_type": "docx"
+  },
+  {
+    "name": "ESSICA CLAIRE",
+    "email": null,
+    "phone": "(555) 432-1000",
+    "skills": [
+      "Microsoft Azure Cloud",
+      "Amazon Web Services (AWS)",
+      "Azure Monitor",
+      "Azure Application Insights",
+      "Log Analytics",
+      "Splunk",
+      "Prometheus",
+      "Bash",
+      "PowerShell",
+      "YAML",
+      "Python",
+      "HCL",
+      "Groovy",
+      "Salesforce",
+      "Grafana",
+      "CloudTrail",
+      "Dynatrace",
+      "Git",
+      "Atlassian Bitbucket",
+      "Azure Repos",
+      "Linux",
+      "Windows",
+      "MacOS",
+      "Jenkins",
+      "CircleCI",
+      "Bamboo",
+      "Azure DevOps",
+      "Nginx",
+      "Apache",
+      "Tomcat",
+      "WebSphere",
+      "JBoss",
+      "Nexus",
+      "Azure Artifacts",
+      "JFrog",
+      "Maven",
+      "MSBuild",
+      "Gradle",
+      "ANT",
+      "Ansible",
+      "Chef",
+      "Terraform",
+      "Kubernetes",
+      "MS SQL Server",
+      "Oracle",
+      "Postgresql",
+      "TCP/IP",
+      "VPC",
+      "FTP/SFTP",
+      "SMTP",
+      "HTTP/HTTPS",
+      "NDS",
+      "DHCP",
+      "NFS",
+      "WAN"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Radius Ai",
+        "duration": "10/2020 to Current",
+        "description": "Migrated applications from on-prem to Azure Cloud, setup POC Oracle database, automated monthly golden image upgrade process, partnered as administrator on Microsoft Azure, involved in provisioning servers through Terraform configuration files, developed YAML scripts for Azure Pipeline automation, responsible for build and deployment of microservices and Java applications into Kubernetes, WebLogic and JBoss application servers"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor",
+        "institution": "Leeds Beckett University",
+        "year": "2016",
+        "gpa": null
+      }
+    ],
+    "summary": "DevOps Engineer and Cloud professional with 6 years of experience in various roles, extremely passionate about Cloud computing and its future with extensive experience on Microsoft Azure Cloud",
+    "applicant_id": 1,
+    "cv_filename": "applicant_5.pdf",
+    "cv_hash": "d29a26ed4b3f0ffd1bf21459f017466e",
+    "processed_date": "2026-01-04T15:28:59.527432",
+    "file_type": "pdf"
+  },
+  {
+    "name": "James Edward",
+    "email": "info@resumekraft.com",
+    "phone": "202-555-0120",
+    "skills": [
+      "AWS Cloud Services",
+      "Red Hat OpenShift",
+      "Linux",
+      "Centos",
+      "Tomcat",
+      "Terraform",
+      "Ansible",
+      "Github",
+      "Jenkins",
+      "Python",
+      "Bash",
+      "Powershell",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": [
+      {
+        "title": "Cloud Devops Engineer",
+        "company": "MarkBarnLLC",
+        "duration": "Feb 2019 - Present",
+        "description": "Deploying and managing cloud-based solutions using platforms such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP)"
+      },
+      {
+        "title": "Solution Architect (DevOps)",
+        "company": "Amazon",
+        "duration": "Jul 2015 - Feb 2019",
+        "description": "Assisted with migration of virtual servers to the AWS cloud environment using the VM Import/Export utilities"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science",
+        "institution": "San Jose State University",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "Highly skilled and experienced Cloud DevOps Engineer with a strong background in designing, implementing, and maintaining scalable cloud infrastructure",
+    "applicant_id": 2,
+    "cv_filename": "applicant_6.pdf",
+    "cv_hash": "c75ff6489a2153b96ae1ce12ea8c7aad",
+    "processed_date": "2026-01-04T15:29:13.755970",
+    "file_type": "pdf"
+  },
+  {
+    "name": null,
+    "email": "youremail@gmail.com",
+    "phone": "895555555",
+    "skills": [
+      "S-Frame",
+      "EPANET",
+      "FlowMaster",
+      "StormCAD",
+      "Culvert Master",
+      "SewerCAD",
+      "Trigonometry"
+    ],
+    "experience": [
+      {
+        "title": "CIVIL ENGINEER",
+        "company": "STR Construction",
+        "duration": "August 2016 - Present",
+        "description": "Supervise 18 project employees, attend meetings, trained new employees, perform drafting, inspect inventories and prepared orders for civil projects."
+      },
+      {
+        "title": "SURVEYOR TECHNICIAN",
+        "company": "Boston Builder Brothers",
+        "duration": "July 2011 - June 2016",
+        "description": "Performed column plumbing and shimming, completed Job Hazard Assessments, wrote weekly quantity reports, maintained client relationships."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. CIVIL ENGINEER",
+        "institution": "King's College",
+        "year": "2011",
+        "gpa": null
+      },
+      {
+        "degree": "A.A. ARCHITECTURE",
+        "institution": "King's College",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "A registered member of ICE and ClOB and a Civil Engineer with 7+ years of experience, capable of working independently with minimum supervision, and committed to providing high quality service to every project, with a focus on health, safety and environmental issues.",
+    "applicant_id": 3,
+    "cv_filename": "applicant_7.pdf",
+    "cv_hash": "fc3cf8fbce38c5f6c5d0218c4d87fe19",
+    "processed_date": "2026-01-04T15:29:27.057394",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": null,
+    "phone": null,
+    "skills": [
+      "Cloud platforms",
+      "AWS",
+      "Azure",
+      "Containers",
+      "Docker",
+      "Kubernetes",
+      "Source and Version Control",
+      "Git",
+      "GitHub",
+      "SVN",
+      "Databases",
+      "Oracle",
+      "SQL Server",
+      "MySQL",
+      "PostgresSQL",
+      "Scripting",
+      "Groovy",
+      "UNIX Shell Scripts",
+      "Bash",
+      "Git Bash",
+      "Putty",
+      "iTerm",
+      "Framework/DevOps Tools",
+      "SonarQube",
+      "Nexus",
+      "Artifactory",
+      "Operating Systems",
+      "Ubuntu",
+      "Red Hat Linux",
+      "Windows",
+      "HP-UX",
+      "Solaris"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Radancy",
+        "duration": "05/2019 to Current",
+        "description": "Set up CI/CD pipelines for Microservices and integrated tools, wrote Ansible playbooks, set up Git repositories, integrated GitHub web hooks into Jenkins, created Dockerfile and automated docker image creation"
+      },
+      {
+        "title": "AZURE CLOUD ENGINEER",
+        "company": "Applied Information Sciences, Inc.",
+        "duration": "02/2016 to 03/2019",
+        "description": "Set up CI/CD pipelines for Microservices and integrated tools, wrote Ansible playbooks, set up Git repositories, integrated GitHub web hooks into Jenkins, implemented master slave architecture"
+      }
+    ],
+    "education": [],
+    "summary": "8+ years of professional IT experience in design, develop, build and deployment of web applications, 3+ years in practicing DevOps, Cloud Automation & Quality Engineering",
+    "applicant_id": 4,
+    "cv_filename": "applicant_8.pdf",
+    "cv_hash": "8e6451570e497a72e32f2c45d6db0df8",
+    "processed_date": "2026-01-04T15:29:49.551701",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": null,
+    "phone": null,
+    "skills": [
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Ansible",
+      "Jenkins",
+      "Maven",
+      "Git",
+      "SQL",
+      "NoSQL",
+      "Java",
+      "Python",
+      "Shell Scripting",
+      "CloudFormation",
+      "Terraform",
+      "Puppet",
+      "Apache",
+      "Tomcat",
+      "WebLogic",
+      "JBoss"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "CADFNT Bigbear",
+        "duration": "12/2020 - present",
+        "description": "Implemented container-based deployments using Kubernetes, worked with container management, and implemented automation using Ansible and Puppet"
+      }
+    ],
+    "education": [],
+    "summary": "Highly skilled DevOps engineer with experience in containerization, automation, and cloud computing",
+    "applicant_id": 5,
+    "cv_filename": "applicant_9.pdf",
+    "cv_hash": "88784527dc12edfd096696f589710c82",
+    "processed_date": "2026-01-04T15:30:36.605772",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": "m.resumesample@example.com",
+    "phone": "(555)432-1000",
+    "skills": [
+      "AWS",
+      "EC2",
+      "Fargate",
+      "ELB",
+      "SES",
+      "SNS",
+      "VPC",
+      "Route53",
+      "Confluence",
+      "Newrelic",
+      "Sumo",
+      "Ops Genie",
+      "Octopus",
+      "Jira",
+      "Git",
+      "Python",
+      "Prometheus",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": [
+      {
+        "title": "Devops Engineer",
+        "company": "Northstar Financial Services Group LLC",
+        "duration": "07/2021-Current",
+        "description": "Monitored automated build and continuous software integration process to drive build/release logic, failure resolution. Provisioned AWS services using Terraform for IAC. Managed databases using SQL and NoSQL technologies, ensuring data integrity and security."
+      },
+      {
+        "title": "Linux Engineer",
+        "company": "Cognizant Technology Solutions",
+        "duration": "06/2019-05/2021",
+        "description": "Maintains and supports Data center operations including server hardware, systems software and all configurations modification required on Microsoft and Linux server. Perform virtual machine deployments and extensively use utilities and high availability tools."
+      },
+      {
+        "title": "Cloud Engineer",
+        "company": "Dish Network Corporation",
+        "duration": null,
+        "description": null
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science",
+        "institution": "East Tennessee State University",
+        "year": "2018",
+        "gpa": null
+      },
+      {
+        "degree": "Bachelor of Science",
+        "institution": "Madonna University",
+        "year": "2012",
+        "gpa": null
+      }
+    ],
+    "summary": "Experienced DevOps and Cloud Engineer with a focus on RedHat Linux and Aws Cloud technologies.",
+    "applicant_id": 6,
+    "cv_filename": "applicant_10.pdf",
+    "cv_hash": "407e07ec5554a60f4c34ffb5025a123b",
+    "processed_date": "2026-01-04T15:31:03.513639",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Tony Almeida",
+    "email": "tony@hiration.com",
+    "phone": "+1(333)5557777",
+    "skills": [
+      "Docker",
+      "GIT",
+      "Nagios",
+      "Linux",
+      "Apache",
+      "couchDB",
+      "load balancing",
+      "AWS",
+      "Android Java",
+      "Python",
+      "Containerization",
+      "Version Control",
+      "Database Management",
+      "Database Administration",
+      "Virtualization",
+      "Cloud Technology Management",
+      "Cloud Computing",
+      "Server Maintenance",
+      "Infrastructure Monitoring",
+      "AVAShellcript",
+      "MySQL",
+      "Windows",
+      "CHEF",
+      "Jenkins",
+      "HAProxy",
+      "VB.net",
+      "Virtualbox",
+      "Networking",
+      "loT",
+      "Wearable Computing"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Rentel Software Development",
+        "duration": "Mar'15-Present",
+        "description": "Managing 30+ Linux servers, component provisioning, handling configuration, deployment of infrastructure and services"
+      },
+      {
+        "title": "Android Developer",
+        "company": "Dragon Embedded Technologies",
+        "duration": "Feb14-Feb15",
+        "description": "Created an Android App using SIP protocol and integrated call management services"
+      },
+      {
+        "title": "Android Developer",
+        "company": "Bingway Solution Pvt.Ltd.",
+        "duration": "Mar10-Jan'14",
+        "description": "Developed an Android App for Android TV service which pairs with a complementary call alerting service for Android phones"
+      }
+    ],
+    "education": [],
+    "summary": "7+ years experienced DevOps Engineer with in-depth experience in managing cloud-based technology and space, effectively handling configuration and deployment of infrastructure and services",
+    "applicant_id": 7,
+    "cv_filename": "applicant_11.pdf",
+    "cv_hash": "1ca2767ad1a98823bc63de6682ca9b7b",
+    "processed_date": "2026-01-04T15:31:22.886835",
+    "file_type": "pdf"
+  },
+  {
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "phone": "(212)204-5645",
+    "skills": [
+      "AutoCAD",
+      "MS Office (Advanced)",
+      "Project Management"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "SOCIALPROJECTSCOMPANY",
+        "duration": "September 1998-Present",
+        "description": "Lead inspections of all work, workmanship, application of materials and equipment installed for conformance with contract documents and code requirements"
+      },
+      {
+        "title": "Engineer",
+        "company": "BIGBOYSBRIGADE",
+        "duration": "September 1998-Present",
+        "description": "Monitor construction progress to document inconsistencies, code violations, improper materials or techniques in the application of materials"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Engineering",
+        "institution": "COWELLUNIVERSITY",
+        "year": "1995",
+        "gpa": null
+      }
+    ],
+    "summary": "Civil Engineer with over 10 years of experience of managing electrical power projects, civil and structural designs",
+    "applicant_id": 8,
+    "cv_filename": "applicant_12.pdf",
+    "cv_hash": "0f89f5a58abff0c26e8f71ca3b62ba50",
+    "processed_date": "2026-01-04T15:31:33.894701",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Aiden Kelly",
+    "email": "aiden_kelly@gmail.com",
+    "phone": "636.507.1407",
+    "skills": [
+      "AutoCAD",
+      "Civil3D",
+      "Project management",
+      "Feasibility studies",
+      "Risk assessment",
+      "Construction supervision",
+      "Technical report writing",
+      "Team management"
+    ],
+    "experience": [
+      {
+        "title": "Senior Civil Engineer",
+        "company": "Smithson Engineering",
+        "duration": "2022-Ongoing",
+        "description": "Led and managed civil engineering projects, resulting in successful project completion and client satisfaction."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Urban Solutions Ltd.",
+        "duration": "2017-2022",
+        "description": "Worked on a wide range of civil engineering projects, including infrastructure development and urban revitalization."
+      }
+    ],
+    "education": [],
+    "summary": "Experienced Civil Engineer with a proven track record of delivering successful civil engineering solutions across various sectors.",
+    "applicant_id": 9,
+    "cv_filename": "applicant_13.pdf",
+    "cv_hash": "1dd59f9654ee40ebf40796c25c43856e",
+    "processed_date": "2026-01-04T15:31:47.307339",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Neil Burrows",
+    "email": "neilburrows@yaho0.com",
+    "phone": "(203) 297-6342",
+    "skills": [
+      "Analytical Thinking Skills",
+      "Expert Field Investigation Skills",
+      "Principles and Practices of Expert Project Management",
+      "Expert Engineering",
+      "Creative Problem Solving"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "Hexagon Corporation",
+        "duration": "Sep 2014 - Sep 2019",
+        "description": "Carefully managed projects so that milestones were met during agreed time and within budget confines. Attended meetings to discuss projects with clients, contractors, and stakeholders. Created detailed plans and frequently monitored progress to assure project goals were met."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Racon & Lewis Ltd",
+        "duration": "Aug 2012 - Aug 2014",
+        "description": "Planned and directed the execution of various projects, keeping economical, administrative, and physical requirements in mind. Trained incoming engineers to meet standards and protocol expectations."
+      },
+      {
+        "title": "Junior Civil Engineer",
+        "company": "Racon & Lewis Ltd",
+        "duration": "Aug 2009 - Aug 2012",
+        "description": "Assisted senior engineers with any and all tasks related to ensuring project success. Inspected all materials to ensure project specifications and quantities properly met."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Civil Engineering",
+        "institution": "New York University",
+        "year": "2011",
+        "gpa": "3.9"
+      },
+      {
+        "degree": "Bachelor of Civil Engineering",
+        "institution": "Manhattan College",
+        "year": "2009",
+        "gpa": null
+      }
+    ],
+    "summary": "Dedicated and experienced Civil Engineer with extensive knowledge of engineering principles, theories, specifications, and standards. Proven track record of finishing complex projects under budget and ahead of schedule.",
+    "applicant_id": 10,
+    "cv_filename": "applicant_14.pdf",
+    "cv_hash": "bb77db9b3d851153d521ea1202748055",
+    "processed_date": "2026-01-04T15:31:59.408842",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Michael Lopez",
+    "email": "@help@enhancv.com",
+    "phone": "+1-732-141-8216",
+    "skills": [
+      "GCP",
+      "DevOps",
+      "Engineer",
+      "AWS",
+      "CloudFormation",
+      "Azure",
+      "Json",
+      "Tensorflow",
+      "TeamCity",
+      "HashiCorp",
+      "Terraform",
+      "Jenkins",
+      "CI/CD"
+    ],
+    "experience": [
+      {
+        "title": "GCP DevOps Engineer",
+        "company": "Lessard",
+        "duration": "2022-Ongoing",
+        "description": "Configuring, developing, and monitoring GCP services and other cloud services to increase delivery speed by 65%. Assured the system is 100% reliable by protecting the GCP with various vulnerabilities patches."
+      },
+      {
+        "title": "Senior DevOps Engineer",
+        "company": "Bernier",
+        "duration": "2018-2021",
+        "description": "Maintained and optimized a 40-node Elasticsearch cluster that collects 1 billion documents daily. Created the new PCI-DSS RHEL6 hardening for the company."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Rolph",
+        "duration": "2014-2018",
+        "description": "Configuring Kubernetes-Based Solutions & Clusters. Ensured 100% code coverage through unit testing and integration tests for all critical use cases."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Software Development",
+        "institution": "Hodges University",
+        "year": "2010-2014",
+        "gpa": null
+      }
+    ],
+    "summary": "GCP DevOps Engineer with 8+ years of experience in GCP, AWS, CloudFormation, Azure engineering, deploying, and maintaining cloud-based solutions to optimize performance.",
+    "applicant_id": 11,
+    "cv_filename": "applicant_15.pdf",
+    "cv_hash": "f04c4263edd19779d06ed0b2ab4f1d54",
+    "processed_date": "2026-01-04T15:32:16.302009",
+    "file_type": "pdf"
+  },
+  {
+    "name": "Kate Chausson",
+    "email": "katechausson@gmail.com",
+    "phone": "435-299-4608",
+    "skills": [
+      "AutoCAD",
+      "Structural Design",
+      "STADDPro Advanced",
+      "Problem Solving",
+      "Interpersonal Skills",
+      "Detail Oriented"
+    ],
+    "experience": [
+      {
+        "title": "Civil Engineer",
+        "company": "Barthold Smith Engineering",
+        "duration": "2014-07 - 2018-08",
+        "description": "Managed 8 projects with average budgets of $3 million. Completed all projects on time and at least 10% under budget. Found three design flaws in ongoing projects, preventing catastrophic failure."
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Asher Wolff Group",
+        "duration": "2014-01 - 2014-06",
+        "description": "Conducted 10 forensic investigations into damaged commercial buildings. Identified 8 major hidden design defects with failed constructions."
+      },
+      {
+        "title": "Civil Engineering Experience",
+        "company": "Various services",
+        "duration": "2013-09 - 2014-01",
+        "description": "Helping 143 residents."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. Civil Engineering",
+        "institution": "University of Idaho",
+        "year": "2009-2013",
+        "gpa": null
+      }
+    ],
+    "summary": "Detail-oriented Civil Engineer and PE with a zest for solving complex problems. Seeking to use proven project management and design skills to improve quality, cost and time metrics for NEPE Engineering.",
+    "applicant_id": 12,
+    "cv_filename": "applicant_16.pdf",
+    "cv_hash": "fca5c814a348a9cadb459161ab14eb9f",
+    "processed_date": "2026-01-04T15:32:28.018528",
+    "file_type": "pdf"
+  },
+  {
+    "name": "JANIS MILLER",
+    "email": null,
+    "phone": "+1 (555) 123 5077",
+    "skills": [
+      "Demonstrate initiative, tenacity and excellent communication skills",
+      "Logical thinker with a willingness to learn",
+      "Resilient and a flexible approach to working",
+      "Results driven with strong communication skills",
+      "Previous work estimation experience",
+      "Interpret subsurface conditions and prepare investigation records",
+      "Contribute to environmental monitoring and technical reports",
+      "Storm water flow and retention calculations, pumping and piping design skills"
+    ],
+    "experience": [
+      {
+        "title": "Graduate Civil Engineer",
+        "company": "SCHUPPE, CREMIN AND FEIL",
+        "duration": "06/2018 \u2014 present",
+        "description": "Engage in a team environment, working closely with project managers and co-workers to complete work programs. Safely performing work, both in the field and office, and operating vehicles on behalf of the company. Perform engineering design calculations and prepare construction documents, including engineering drawings, specifications, and bid documents, for a variety of environmental site remediation projects. Serve as a resident engineer / site lead for construction quality assurance."
+      },
+      {
+        "title": "Graduate Civil Engineer",
+        "company": "LEANNON-LEMKE",
+        "duration": "04/2014 - 04/2018",
+        "description": "Assist with writing proposals, reports, cost estimating, specifications, and permit documents with senior technical advice and review. Handle equipment, including operation, calibration, and maintenance, in accordance with regulatory requirements. Coordinate and provide oversight of subcontractors. Document field activities and verbally communicate site conditions, observations, and activities. Travel for out-of-town project opportunities. Work outdoors in all seasonal weather conditions."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's",
+        "institution": "OTIS COLLEGE OF ART AND DESIGN",
+        "year": null,
+        "gpa": null
+      }
+    ],
+    "summary": null,
+    "applicant_id": 13,
+    "cv_filename": "applicant_18.docx",
+    "cv_hash": "a757797c9577549b7649434824cc8241",
+    "processed_date": "2026-01-04T15:32:44.845173",
+    "file_type": "docx"
+  },
+  {
+    "name": "Robert Smith",
+    "email": "Email: Senior Civil Engineer Linkedln:mnkedin",
+    "phone": "(123)456 72",
+    "skills": [
+      "Construction Management",
+      "Civil Engineering",
+      "Contract Administration"
+    ],
+    "experience": [
+      {
+        "title": "Senior Civil Engineer",
+        "company": "WELL HONOR CONSTRUCTION CORPORATION",
+        "duration": "August 2013 - 2020",
+        "description": "Anused On public and private buildings with US$200 million in revenue and 100 employees, Supervised all aspects of construction projects"
+      },
+      {
+        "title": "Senior Civil Engineer",
+        "company": "Delta Corporation",
+        "duration": "2010 - 2013",
+        "description": "Program Manager for GGaHTD Bridge inspection program"
+      },
+      {
+        "title": "Senior Environmental Engineer",
+        "company": null,
+        "duration": null,
+        "description": "phase and phase environmental site assessments, LIST removal, stormwater pollution prevention plans"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Business Administration",
+        "institution": "University of Michigan",
+        "year": null,
+        "gpa": null
+      }
+    ],
+    "summary": "A highly talented, professional and dedicated Civil Engineer with twelve years experience in planning, designing, supervision and directing the construction and maintenance of buildings, roads and pipelines",
+    "applicant_id": 14,
+    "cv_filename": "applicant_19.docx",
+    "cv_hash": "67493b9364f65cce4bbce4382f3b12cc",
+    "processed_date": "2026-01-04T15:32:45.753751",
+    "file_type": "docx"
+  },
+  {
+    "name": "Jessica Claire",
+    "email": "resumesample@example.com",
+    "phone": "(555) 432-1000",
+    "skills": [
+      "C",
+      "Java",
+      "Active Directory",
+      "Linux",
+      "Development",
+      "Sys Admin",
+      "Networking"
+    ],
+    "experience": [
+      {
+        "title": "Devops Engineer",
+        "company": "Deloitte & Touche L.L.P.",
+        "duration": "04/2013 - Current",
+        "description": "Designed a development suite of open source, cross platform tools and migrated existing teams to new dev environment"
+      },
+      {
+        "title": "Systems Engineer",
+        "company": "Collins Aerospace",
+        "duration": "04/2013 - 04/2015",
+        "description": "Windows CE Driver and App Development, Improved reference Wifi driver, wrote MFC GUI, Embedded Linux Development"
+      },
+      {
+        "title": "Engineering Co-op",
+        "company": "Baxter",
+        "duration": "2011 - 07/2012",
+        "description": "Improved build server compilation of multi-layer software project, Implemented Obfuscation solution"
+      },
+      {
+        "title": "Technician",
+        "company": "Eurofins Scient.",
+        "duration": "04/2010 - 2011",
+        "description": "Prepared documentation and calculations for renewal of A2LA accreditation, Calculated uncertainty statistics for calibration equipment"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science: Computer Engineering",
+        "institution": "The University of Akron",
+        "year": "2013",
+        "gpa": null
+      }
+    ],
+    "summary": "Systems Engineer with expertise in all aspects of the software development life cycle, including requirements analysis, design, development and production support",
+    "applicant_id": 15,
+    "cv_filename": "applicant_20.docx",
+    "cv_hash": "d2879589e9cffa825bd2754a321dda48",
+    "processed_date": "2026-01-04T15:32:46.677442",
+    "file_type": "docx"
+  },
+  {
+    "name": "Payton Webster",
+    "email": "payton.webster10@yahoo.com",
+    "phone": "1-332-521-6389",
+    "skills": [
+      "AWS",
+      "Jenkins",
+      "Cit",
+      "Python",
+      "Kubernetes",
+      "CI/CD pipelines",
+      "containerization"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Tech Solutions Inc.",
+        "duration": "2022 - Ongoing",
+        "description": "Developed and executed comprehensive DevOps strategies, resulting in an increase in system scalability and a reduction in deployment time by 50%. Implemented CI/CD pipelines using Jenkins, Git, and Docker to automate software delivery processes. Improved system monitoring and alerting capabilities, enhancing overall system reliability by 40%. Collaborated with development teams to identify and resolve performance bottlenecks, resulting in a 30% increase in system response time."
+      },
+      {
+        "title": "SRE Engineer",
+        "company": "Cloud Technologies Co.",
+        "duration": "2017 - 2022",
+        "description": "Managed and optimized cloud infrastructure, ensuring high availability and scalability for critical systems used by millions of users. Implemented Kubernetes for container orchestration, resulting in a 20% reduction in infrastructure costs. Automated manual tasks using Ansible, saving an average of 10 hours per week for the operations team. Developed disaster recovery plans and conducted regular system backups, minimizing downtime and data loss in case of failures."
+      },
+      {
+        "title": "Software Developer",
+        "company": "Innovative Solutions Ltd.",
+        "duration": "2015 - 2017",
+        "description": "Designed and developed scalable web applications using Python and Django framework, ensuring efficient and reliable performance. Implemented automated testing using pytest, resulting in a 40% reduction in production bugs. Optimized database performance by implementing efficient query algorithms, leading to a 30% decrease in response time. Implemented containerization using Docker, improving application deployment and scalability."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's degree",
+        "institution": "Unknown",
+        "year": "Unknown",
+        "gpa": null
+      }
+    ],
+    "summary": "Passionate and experienced DevOps Engineer with a Bachelor's degree in Computer Science and over 6 years of professional experience. Skilled in implementing cloud-based solutions, CI/CD pipelines, and containerization technologies. Expertise in AWS, Jenkins, Cit, Python, and Kubernetes. Proven track record of optimizing system performance, reducing deployment time, and enhancing overall reliability. Strong problem-solving and communication skills. Actively seek opportunities to expand knowledge and collaborate with cross-functional teams. Most proud of contributions to open-source projects and mentoring junior engineers.",
+    "applicant_id": 16,
+    "cv_filename": "applicant_21.docx",
+    "cv_hash": "3f2311cb4159f1396a2a9e18fa9942d5",
+    "processed_date": "2026-01-04T15:32:47.828844",
+    "file_type": "docx"
+  },
+  {
+    "name": "Abdirahman Dickinson",
+    "email": "john-hempstead@example.com",
+    "phone": "854-831-1367",
+    "skills": [
+      "ansible",
+      "lit-yuk",
+      "gir",
+      "aws",
+      "devops",
+      "python",
+      "docker",
+      "puppet",
+      "apache"
+    ],
+    "experience": [
+      {
+        "title": "Sr. DevOps Engineer",
+        "company": "Dufour",
+        "duration": "2015 - Ongoing",
+        "description": "Managed a Chef environment with roles, 400 cookbooks, and 5,000 nodes. Created the new PCI-DSS RHEL 6 hardening for the company. Completed data automation project 3 months ahead of schedule and $80k under budget for our manufacturing sites in China."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Lessard",
+        "duration": "2013",
+        "description": "On-call 24/7 as a L5 engineer. Have experience working on Microsoft Office 365 System. Maintained and optimized a 40-node ElasticSearch that collects billion documents daily."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Stracke",
+        "duration": "2011 - 2013",
+        "description": "Worked with a team of developers to develop Human Manager using Spring and Angular."
+      },
+      {
+        "title": "Junior DevOps Engineer",
+        "company": "Wyman Ltd",
+        "duration": "2010-2011",
+        "description": ""
+      }
+    ],
+    "education": [
+      {
+        "degree": null,
+        "institution": "University of Richmond",
+        "year": "2006 - 2010",
+        "gpa": "3.85 / 4.0"
+      }
+    ],
+    "summary": "Human resources are like natural resources; they're often buried deep. You have to go looking for them, they're not just lying around on the surface. You have to create the circumstances where they show themselves. - Ken Robinson",
+    "applicant_id": 17,
+    "cv_filename": "applicant_22.docx",
+    "cv_hash": "4907adfe68dea8224ccf6e40baf2103c",
+    "processed_date": "2026-01-04T15:32:48.974014",
+    "file_type": "docx"
+  },
+  {
+    "name": "James Edward",
+    "email": "info@resumekraft.com",
+    "phone": "202-555-0120",
+    "skills": [
+      "AWS Cloud Services",
+      "Red Hat OpenShift",
+      "Linux",
+      "Centos",
+      "Tomcat",
+      "Apache",
+      "Terraform",
+      "Ansible",
+      "Github",
+      "Jenkins"
+    ],
+    "experience": [
+      {
+        "title": "Cloud DevOps Engineer",
+        "company": "Mark Barn LLC",
+        "duration": "Feb 2019 - Present",
+        "description": "Experience in deploying and managing cloud-based solutions, preferably using platforms such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP)"
+      },
+      {
+        "title": "SOLUTION ARCHITECT (Devops)",
+        "company": "Amazon",
+        "duration": "Jul 2015 - Feb 2019",
+        "description": "Assist with migration of virtual servers to the AWS cloud environment using the VM Import/Export utilities"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelors of Science",
+        "institution": "San Jose State University",
+        "year": "2008",
+        "gpa": null
+      }
+    ],
+    "summary": "Highly skilled and experienced Cloud DevOps Engineer with a strong background in designing, implementing, and maintaining scalable cloud infrastructure",
+    "applicant_id": 18,
+    "cv_filename": "applicant_23.docx",
+    "cv_hash": "b76c019ce86f950a7ad753fbb1560349",
+    "processed_date": "2026-01-04T15:32:49.752361",
+    "file_type": "docx"
+  }
+]

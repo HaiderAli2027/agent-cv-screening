@@ -1,0 +1,1011 @@
+{
+  "timestamp": "2026-01-05T19:52:12.326477",
+  "job_applicant_mappings": {
+    "civil_engineer": [
+      {
+        "applicant_id": null,
+        "name": "Antonette Dach",
+        "email": null,
+        "match_percentage": 100.0,
+        "matched_skills": [
+          "autocad",
+          "civil 3d",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "missing_skills": [],
+        "experience_match": 100.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 100.0,
+        "match_explanation": "Skills: 100%, Experience: 100%, Education: 100%",
+        "rank": 1
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": "resumesample@example.com",
+        "match_percentage": 80.0,
+        "matched_skills": [
+          "autocad",
+          "civil 3d",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "missing_skills": [],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 100.0,
+        "match_explanation": "Skills: 100%, Experience: 100%, Education: 0% | Feedback: 80%",
+        "rank": 2
+      },
+      {
+        "applicant_id": null,
+        "name": "Aiden Kelly",
+        "email": "aiden_kelly@gmail.com",
+        "match_percentage": 50.0,
+        "matched_skills": [
+          "project management",
+          "autocad"
+        ],
+        "missing_skills": [
+          "Civil 3D",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 40.0,
+        "match_explanation": "Skills: 40%, Experience: 100%, Education: 0%",
+        "rank": 3
+      },
+      {
+        "applicant_id": null,
+        "name": "Harper Russo",
+        "email": "hello@reallygreatsite.com",
+        "match_percentage": 50.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 100%",
+        "rank": 4
+      },
+      {
+        "applicant_id": null,
+        "name": "John Doe",
+        "email": "john.doe@gmail.com",
+        "match_percentage": 50.0,
+        "matched_skills": [
+          "project management",
+          "autocad"
+        ],
+        "missing_skills": [
+          "Civil 3D",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 40.0,
+        "match_explanation": "Skills: 40%, Experience: 100%, Education: 0%",
+        "rank": 5
+      },
+      {
+        "applicant_id": null,
+        "name": "JANIS MILLER",
+        "email": null,
+        "match_percentage": 50.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 100%",
+        "rank": 6
+      },
+      {
+        "applicant_id": null,
+        "name": "Payton Webster",
+        "email": "payton.webster10@yahoo.com",
+        "match_percentage": 50.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 100%",
+        "rank": 7
+      },
+      {
+        "applicant_id": null,
+        "name": "Calvin Johnson",
+        "email": "c_johnson@yahoo.com",
+        "match_percentage": 40.0,
+        "matched_skills": [
+          "autocad"
+        ],
+        "missing_skills": [
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 20.0,
+        "match_explanation": "Skills: 20%, Experience: 100%, Education: 0%",
+        "rank": 8
+      },
+      {
+        "applicant_id": null,
+        "name": "Kate Chausson",
+        "email": "katechausson@gmail.com",
+        "match_percentage": 40.0,
+        "matched_skills": [
+          "autocad"
+        ],
+        "missing_skills": [
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 20.0,
+        "match_explanation": "Skills: 20%, Experience: 100%, Education: 0%",
+        "rank": 9
+      },
+      {
+        "applicant_id": null,
+        "name": "Neil Burrows",
+        "email": "neilburrows@yaho0.com",
+        "match_percentage": 40.0,
+        "matched_skills": [
+          "project management"
+        ],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 20.0,
+        "match_explanation": "Skills: 20%, Experience: 100%, Education: 0%",
+        "rank": 10
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": null,
+        "match_percentage": 35.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0% | Feedback: 80%",
+        "rank": 11
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": "m.resumesample@example.com",
+        "match_percentage": 35.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0% | Feedback: 80%",
+        "rank": 12
+      },
+      {
+        "applicant_id": null,
+        "name": "ESSICA CLAIRE",
+        "email": null,
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 13
+      },
+      {
+        "applicant_id": null,
+        "name": "James Edward",
+        "email": "info@resumekraft.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 14
+      },
+      {
+        "applicant_id": null,
+        "name": null,
+        "email": "youremail@gmail.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 15
+      },
+      {
+        "applicant_id": null,
+        "name": "JESSICACLAIRE",
+        "email": null,
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 16
+      },
+      {
+        "applicant_id": null,
+        "name": "Tony Almeida",
+        "email": "tony@hiration.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 17
+      },
+      {
+        "applicant_id": null,
+        "name": "Michael Lopez",
+        "email": "@help@enhancv.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 18
+      },
+      {
+        "applicant_id": null,
+        "name": "Robert Smith",
+        "email": "Email: Senior Civil Engineer Linkedln:mnkedin",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 19
+      },
+      {
+        "applicant_id": null,
+        "name": "Abdirahman Dickinson",
+        "email": "john-hempstead@example.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "AutoCAD",
+          "Civil 3D",
+          "project management",
+          "construction materials",
+          "structural analysis"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 100%, Education: 0%",
+        "rank": 20
+      }
+    ],
+    "devops_engineer": [
+      {
+        "applicant_id": null,
+        "name": "Antonette Dach",
+        "email": null,
+        "match_percentage": 65.625,
+        "matched_skills": [
+          "aws",
+          "gitlab ci",
+          "github actions",
+          "ec2",
+          "docker"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 31.25,
+        "match_explanation": "Skills: 31%, Experience: 150%, Education: 100%",
+        "rank": 1
+      },
+      {
+        "applicant_id": null,
+        "name": "Payton Webster",
+        "email": "payton.webster10@yahoo.com",
+        "match_percentage": 62.5,
+        "matched_skills": [
+          "jenkins",
+          "aws",
+          "kubernetes",
+          "python"
+        ],
+        "missing_skills": [
+          "GitLab CI",
+          "GitHub Actions",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash"
+        ],
+        "experience_match": 150.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 25.0,
+        "match_explanation": "Skills: 25%, Experience: 150%, Education: 100%",
+        "rank": 2
+      },
+      {
+        "applicant_id": null,
+        "name": "James Edward",
+        "email": "info@resumekraft.com",
+        "match_percentage": 61.25,
+        "matched_skills": [
+          "ansible",
+          "linux",
+          "kubernetes",
+          "terraform",
+          "bash",
+          "docker",
+          "jenkins",
+          "aws",
+          "python",
+          "github actions"
+        ],
+        "missing_skills": [
+          "GitLab CI",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Prometheus/Grafana"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 62.5,
+        "match_explanation": "Skills: 62%, Experience: 150%, Education: 0%",
+        "rank": 3
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": "m.resumesample@example.com",
+        "match_percentage": 61.25,
+        "matched_skills": [
+          "kubernetes",
+          "terraform",
+          "docker",
+          "ec2",
+          "aws",
+          "python",
+          "gitlab ci",
+          "github actions",
+          "prometheus/grafana",
+          "linux"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Ansible",
+          "Bash"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 62.5,
+        "match_explanation": "Skills: 62%, Experience: 100%, Education: 0%",
+        "rank": 4
+      },
+      {
+        "applicant_id": null,
+        "name": "JANIS MILLER",
+        "email": null,
+        "match_percentage": 53.125,
+        "matched_skills": [
+          "rds"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 100.0,
+        "skill_match_percentage": 6.25,
+        "match_explanation": "Skills: 6%, Experience: 150%, Education: 100%",
+        "rank": 5
+      },
+      {
+        "applicant_id": null,
+        "name": "JESSICACLAIRE",
+        "email": null,
+        "match_percentage": 51.875,
+        "matched_skills": [
+          "aws",
+          "kubernetes",
+          "docker",
+          "bash",
+          "gitlab ci",
+          "github actions",
+          "linux"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Python"
+        ],
+        "experience_match": 133.33333333333331,
+        "education_match": 0.0,
+        "skill_match_percentage": 43.75,
+        "match_explanation": "Skills: 44%, Experience: 133%, Education: 0%",
+        "rank": 6
+      },
+      {
+        "applicant_id": null,
+        "name": "Tony Almeida",
+        "email": "tony@hiration.com",
+        "match_percentage": 48.75,
+        "matched_skills": [
+          "linux",
+          "aws",
+          "python",
+          "docker",
+          "gitlab ci",
+          "github actions"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Bash"
+        ],
+        "experience_match": 100.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 37.5,
+        "match_explanation": "Skills: 38%, Experience: 100%, Education: 0%",
+        "rank": 7
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": "resumesample@example.com",
+        "match_percentage": 45.625,
+        "matched_skills": [
+          "linux",
+          "gitlab ci",
+          "github actions",
+          "ec2",
+          "docker"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "AWS",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 31.25,
+        "match_explanation": "Skills: 31%, Experience: 150%, Education: 0%",
+        "rank": 8
+      },
+      {
+        "applicant_id": null,
+        "name": "ESSICA CLAIRE",
+        "email": null,
+        "match_percentage": 44.375,
+        "matched_skills": [
+          "ansible",
+          "linux",
+          "kubernetes",
+          "terraform",
+          "bash",
+          "jenkins",
+          "python",
+          "gitlab ci",
+          "github actions",
+          "aws",
+          "prometheus/grafana"
+        ],
+        "missing_skills": [
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker"
+        ],
+        "experience_match": 33.33333333333333,
+        "education_match": 0.0,
+        "skill_match_percentage": 68.75,
+        "match_explanation": "Skills: 69%, Experience: 33%, Education: 0%",
+        "rank": 9
+      },
+      {
+        "applicant_id": null,
+        "name": "Abdirahman Dickinson",
+        "email": "john-hempstead@example.com",
+        "match_percentage": 42.5,
+        "matched_skills": [
+          "ansible",
+          "python",
+          "aws",
+          "docker"
+        ],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Linux",
+          "Bash"
+        ],
+        "experience_match": 133.33333333333331,
+        "education_match": 0.0,
+        "skill_match_percentage": 25.0,
+        "match_explanation": "Skills: 25%, Experience: 133%, Education: 0%",
+        "rank": 10
+      },
+      {
+        "applicant_id": null,
+        "name": "Harper Russo",
+        "email": "hello@reallygreatsite.com",
+        "match_percentage": 40.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 66.66666666666666,
+        "education_match": 100.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 67%, Education: 100%",
+        "rank": 11
+      },
+      {
+        "applicant_id": null,
+        "name": "Michael Lopez",
+        "email": "@help@enhancv.com",
+        "match_percentage": 39.375,
+        "matched_skills": [
+          "jenkins",
+          "terraform",
+          "aws"
+        ],
+        "missing_skills": [
+          "GitLab CI",
+          "GitHub Actions",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 18.75,
+        "match_explanation": "Skills: 19%, Experience: 150%, Education: 0%",
+        "rank": 12
+      },
+      {
+        "applicant_id": null,
+        "name": "Jessica Claire",
+        "email": null,
+        "match_percentage": 35.0,
+        "matched_skills": [
+          "ansible",
+          "kubernetes",
+          "docker",
+          "jenkins",
+          "aws",
+          "python",
+          "gitlab ci",
+          "github actions"
+        ],
+        "missing_skills": [
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Linux",
+          "Bash"
+        ],
+        "experience_match": 33.33333333333333,
+        "education_match": 0.0,
+        "skill_match_percentage": 50.0,
+        "match_explanation": "Skills: 50%, Experience: 33%, Education: 0%",
+        "rank": 13
+      },
+      {
+        "applicant_id": null,
+        "name": "Calvin Johnson",
+        "email": "c_johnson@yahoo.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 14
+      },
+      {
+        "applicant_id": null,
+        "name": "Aiden Kelly",
+        "email": "aiden_kelly@gmail.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 15
+      },
+      {
+        "applicant_id": null,
+        "name": "Kate Chausson",
+        "email": "katechausson@gmail.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 16
+      },
+      {
+        "applicant_id": null,
+        "name": null,
+        "email": "youremail@gmail.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 17
+      },
+      {
+        "applicant_id": null,
+        "name": "Neil Burrows",
+        "email": "neilburrows@yaho0.com",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 18
+      },
+      {
+        "applicant_id": null,
+        "name": "Robert Smith",
+        "email": "Email: Senior Civil Engineer Linkedln:mnkedin",
+        "match_percentage": 30.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 150.0,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 150%, Education: 0%",
+        "rank": 19
+      },
+      {
+        "applicant_id": null,
+        "name": "John Doe",
+        "email": "john.doe@gmail.com",
+        "match_percentage": 19.999999999999996,
+        "matched_skills": [],
+        "missing_skills": [
+          "Jenkins",
+          "GitLab CI",
+          "GitHub Actions",
+          "AWS",
+          "EC2",
+          "S3",
+          "RDS",
+          "Lambda",
+          "Docker",
+          "Kubernetes",
+          "Prometheus/Grafana",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Bash",
+          "Python"
+        ],
+        "experience_match": 66.66666666666666,
+        "education_match": 0.0,
+        "skill_match_percentage": 0.0,
+        "match_explanation": "Skills: 0%, Experience: 67%, Education: 0%",
+        "rank": 20
+      }
+    ]
+  },
+  "summary": {
+    "total_jobs": 2,
+    "total_unique_applicants": 20,
+    "jobs_with_matches": 2
+  }
+}

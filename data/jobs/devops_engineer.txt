@@ -1,0 +1,19 @@
+Job Title: DevOps Engineer
+Location: Remote
+
+Job Description:
+We are seeking a skilled DevOps Engineer to manage our infrastructure and CI/CD pipelines. You will work closely with development teams to ensure high availability and scalability of our services.
+
+Responsibilities:
+- Design and implement CI/CD pipelines using Jenkins, GitLab CI, or GitHub Actions.
+- Manage cloud infrastructure on AWS (EC2, S3, RDS, Lambda).
+- Containerize applications using Docker and orchestrate with Kubernetes.
+- Monitor system performance and troubleshoot issues using Prometheus/Grafana.
+- Automate infrastructure provisioning using Terraform or Ansible.
+
+Requirements:
+- Bachelor's degree in Computer Science or related field.
+- 3+ years of experience in DevOps or Site Reliability Engineering.
+- Strong proficiency in Linux validation and scripting (Bash/Python).
+- Experience with Docker, Kubernetes, and AWS services.
+- Knowledge of networking and security best practices.

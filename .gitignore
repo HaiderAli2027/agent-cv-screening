@@ -1,0 +1,106 @@
+# .gitignore - AI CV Screening Agent
+# Ignore files that should not be committed to version control
+
+# ============================================================================
+# SENSITIVE DATA & ENVIRONMENT
+# ============================================================================
+
+# Environment variables (contains API keys!)
+.env
+.env.local
+
+# API Keys and credentials
+*.key
+*.pem
+*.crt
+*.p12
+
+# ============================================================================
+# PYTHON & VIRTUAL ENVIRONMENTS
+# ============================================================================
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Package installation
+*.egg-info/
+dist/
+build/
+
+# mypy type checking
+.mypy_cache/
+.dmypy.json
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# OS SPECIFIC
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+$RECYCLE.BIN/
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+__pycache__/
+
+# Processed data (keep raw data, ignore processed)
+data/processed_cvs/
+data/*.backup.json
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Keep these directories even if empty
+!data/.gitkeep
+!data/cvs/.gitkeep
+!data/jobs/.gitkeep

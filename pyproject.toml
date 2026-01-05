@@ -1,0 +1,50 @@
+[project]
+name = "resume-screening-agent"
+version = "0.1.0"
+description = "CV Screening Agent using OpenAI Agents SDK with Groq"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.1.0",      # OpenAI Agents Python SDK
+    "groq>=0.4.1",               # Groq API client for llama3
+    "pydantic>=2.10.0",          # Data validation
+    "pydantic-settings>=2.7.0",  # Settings management
+    "python-dotenv>=1.0.1",      # Environment variables
+    "pymupdf>=1.25.0",           # PDF parsing
+    "python-docx>=1.1.2",        # DOCX parsing
+    "easyocr>=1.7.0",            # OCR for scanned documents
+    "rapidocr-onnxruntime>=1.3.0", # Fast OCR alternative
+    "rich>=13.9.0",              # Terminal UI and formatting
+    "loguru>=0.7.2",             # Advanced logging
+    "typer>=0.21.0",             # CLI framework
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "black>=24.0.0",
+    "ruff>=0.8.0",
+    "ipykernel>=6.29.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+lint.select = ["E", "F", "I"] # Basic error checking and import sorting
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
