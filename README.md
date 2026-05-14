@@ -1,13 +1,12 @@
 # 🤖 AI CV Screening Agent
 
-Automatically extract, parse, and match CVs to job descriptions using AI agents with Groq integration. Simple, fast, and smart!
+Automatically extract, analyze, and match CVs to job descriptions using AI-powered agents with Groq integration. Fast, scalable, and built to simplify modern recruitment workflows.
 
 ---
 
 ## 📋 Overview
 
-Stop wasting time on manual CV screening! This AI-powered system automates the entire hiring process by:
-
+Manual CV screening is slow, repetitive, and difficult to scale. This AI-driven system automates the hiring workflow by intelligently processing resumes and ranking candidates against job requirements.
 - **📄 Extracting** applicant data from PDF, DOCX, and scanned documents
 - **🤖 Parsing** structured information using AI agents
 - **🎯 Matching** applicants to jobs with intelligent scoring
